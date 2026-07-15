@@ -1,0 +1,22 @@
+Set Administrator password
+
+Accept Remote Desktop
+
+Rename SERVER
+
+Activation
+
+New-Item -ItemType Directory -Path "C:\Hyper-V\Virtual Machines" -Force
+New-Item -ItemType Directory -Path "C:\Hyper-V\Virtual Hard Disks" -Force
+
+
+Hyper-V 
+New Virtual Switch - External - Name: Virtual Switch - External network - OK
+New Virtual Machine - Name: (DC1, APP1, FS1, ...)
+Specify Generation - Generation 2
+Assign Memory - Startup memory: (1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072 MB)
+Configure Networking - Virtual Switch
+Connect Virtual Hard Disk - Name: (DC1, APP1, FS1, ....vhdx) - Location - C:\Hyper-V\Virtual Hard Disks - Size (32, 64, 128, 256, 512, 1024, ...GB)
+Installation Options - .iso
+Finish
+
